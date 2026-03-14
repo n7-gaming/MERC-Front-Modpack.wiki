@@ -24,7 +24,7 @@ Valid Game Types:
     boot - Bootcamp
     conq - Conquest
 
-Next do /assets edit games <mapName> lobby
+⚠️ Next do /assets edit games <mapName> lobby
 
 This sets the lobby at your current location.
 Make sure to set the lobby before anything else! Without the lobby, the game will not properly run This will set the match lobby at your currently location
@@ -192,6 +192,8 @@ List all Doors and Zone triggers:
 /assets edit games <mapName> doors
 
 ## CONQUEST (conq)
+
+⚠️ Conquest is no longer officially supported
 
 ### Capture Points
 
