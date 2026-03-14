@@ -1,29 +1,10 @@
-## MERC-Front Serverside pack (mf_serverside_resourcepack)
+MERC-Front uses datapacks to provide small gameplay systems and server-side functionality required by the network.
+Datapacks are used to implement mechanics that are easier to manage through Minecraft commands rather than mods.
+Currently the project includes one datapack.
 
-this is the world specific resource pack that is forced when joining the official servers.
+## Current Datapacks
+### Spawn on join V5 (spawn_on_join_1.21_datapack_v5)
 
-## Features
-### Map Vote Images
+The spawn_on_join datapack ensures that players are automatically teleported to a defined location (default is 0.0.0) when they join the server. It also sends a welcome message and some confetti.
 
-The resource pack includes the images used for map voting. These images allow players to preview maps during the voting process and make the selection interface clearer and more visually consistent.
-
-### Custom Crosshairs
-
-The pack currently includes one custom crosshair.
-
-Crosshair Names / Values:
-
-N7 / n7
-
-Additional crosshairs may be added in future updates.
-
-### Voice Chat Icons
-
-The pack removes certain floating icons from Simple Voice Chat that normally appear above players.
-These icons can unintentionally reveal player positions because they remain visible:
-
-* through fog
-* at long distances
-* above enemy players
-
-Removing them prevents this potential visibility exploit and helps maintain fair gameplay.
+This is primarily used for the lobby system, ensuring that players always spawn in the intended starting area rather than the last map they played.
