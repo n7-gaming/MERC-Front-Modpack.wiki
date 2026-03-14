@@ -8,9 +8,9 @@ With the BlockFront asset system, custom matches are separated into two groups:
 The games group deals with the actual playable matches whereas the maps group deals with custom shaders, map names, authors, and fog. If you want to create a full match you will have to create a match with both types and then merge them together.
 
 /assets create games <mapName> <game type>
-Example: /assets create games Heights dom
+Example: /assets create games Indochina dom
 
-This will create a match with the name Anzio and the gamemode as Domination
+This will create a match with the name Anzio and the gamemode as Domination.  It is recommended that you name games using the following convention: gamemode_map (e.g: tdm_Indochina).
 
 Valid Game Types:
 
@@ -259,14 +259,17 @@ The maps group will control all the custom shaders and fog. You will create this
 
 Example: /assets create maps mapAnzio sealalert
 
-This will create a map with the name mapAnzio and the map creator as sealalert
-Environments
+This will create a map with the name mapAnzio and the map creator as sealalert. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
+
+### Environments
 
 Environments allow you to have different setting presets for the map chosen at random. The "default" environment is created automatically, and cannot be removed.
 
-### Create environment:
+Create environment:
 
-/assets edit maps <mapName> environment add <environmentName>
+In order to create a new enviroment use /assets edit maps <mapName> environment add <environmentName>
+
+Remember that any changes made in one enviroment will not affect any other one, so having a list of all changes made can come in handy in the future.
 
 ### Shaders & Fog
 
@@ -277,9 +280,9 @@ bf:shaders/post/flashlight.json
 bf:shaders/post/italy.json
 bf:shaders/post/nezhit.json
 
-Example: /assets edit maps Hangar environment edit default shader set Nezhit
+Example: /assets edit maps Heights environment edit default shader set Nezhit
 
-This will set the map named "Hangar" to the Nezhit shaders
+This will set the map named "Heights" to the Nezhit shaders
 
 To change the color of the fog, light, sky, or water, do:
 
@@ -306,6 +309,18 @@ If you want to remove, do:
 Example: /assets edit maps Nezhit environment edit default fogDensity set 10 25
 
 This will start the fog 10 blocks around the player, then do a smooth transition on 15 more blocks to be completely opaque.
+
+### Skybox and Clouds
+
+Using "/assets edit maps (map name) enviroment edit (enviroment name) (sky/clouds) (enable/disable)" Will toggle the skybox or clouds.
+
+### Weather effects
+
+Using "/assets edit maps (map name) enviroment edit (enviroment name) weather add (weather name)" can be used to add custom weather effects.
+
+    They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
+
+Using "/assets edit maps (map name) environment edit (enviroment name) entitySpawn add (entity)" will spawn mobs upon starting a match wherever the creator stood when typing the command.
 
 ### Teams
 
