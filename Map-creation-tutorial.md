@@ -1,6 +1,6 @@
 GAME CREATION
 
-With this new asset system, custom matches are separated into two groups:
+With the BlockFront asset system, custom matches are separated into two groups:
 
     games
     maps
@@ -8,7 +8,7 @@ With this new asset system, custom matches are separated into two groups:
 The games group deals with the actual playable matches whereas the maps group deals with custom shaders, map names, authors, and fog. If you want to create a full match you will have to create a match with both types and then merge them together.
 
 /assets create games <mapName> <game type>
-Example: /assets create games Anzio dom
+Example: /assets create games Heights dom
 
 This will create a match with the name Anzio and the gamemode as Domination
 
@@ -21,10 +21,12 @@ Valid Game Types:
     ffa - Free For All
     inf - Infected
     boot - Bootcamp
-    def - Defusal
-    mov - Trailer
-    sg - Survival Games
     conq - Conquest
+
+Next do /assets edit games <mapName> lobby
+
+Make sure to set the lobby before anything else! Without the lobby, the game will not properly run This will set the match lobby at your currently location
+Capture Points
 
 [Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
 DOMINATION (dom)
