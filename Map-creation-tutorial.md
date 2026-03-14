@@ -8,9 +8,10 @@ With the BlockFront asset system, custom matches are separated into two groups:
 The games group deals with the actual playable matches whereas the maps group deals with custom shaders, map names, authors, and fog. If you want to create a full match you will have to create a match with both types and then merge them together.
 
 /assets create games <mapName> <game type>
+
 Example: /assets create games Indochina dom
 
-This will create a match with the name Anzio and the gamemode as Domination.  It is recommended that you name games using the following convention: gamemode_map (e.g: tdm_Indochina).
+This will create a match with the name Indochina and the gamemode as Domination.  It is recommended that you name games using the following convention: gamemode_map (e.g: tdm_Indochina).
 
 Valid Game Types:
 
@@ -25,8 +26,8 @@ Valid Game Types:
 
 Next do /assets edit games <mapName> lobby
 
+This sets the lobby at your current location.
 Make sure to set the lobby before anything else! Without the lobby, the game will not properly run This will set the match lobby at your currently location
-Capture Points
 
 ## DOMINATION (dom)
 
@@ -34,7 +35,7 @@ Capture Points
 
 /assets edit games <mapName> cpoint add <point>
 
- Example: /assets edit games Anzio cpoint add A
+ Example: /assets edit games Indochina cpoint add A
 
 This will set capture point A at your current location.
 
@@ -46,7 +47,7 @@ This will clear all created capture points
 
 /assets edit games <mapName> apoint add
 
-Example: /assets edit games Anzio apoint add
+Example: /assets edit games Indochina apoint add
 
 This will create an ammo point at your current location
 
@@ -59,7 +60,7 @@ This will clear all created ammo points
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
-Example: /assets edit games Anzio spawn add Axis
+Example: /assets edit games Indochina spawn add Axis
 
 This will set the Axis spawn at your current location. If you would like to set the allies spawn, replace Axis with Allies in the command above.
 
@@ -196,7 +197,7 @@ List all Doors and Zone triggers:
 
 /assets edit games <mapName> cpoint add <point>
 
-Example: /assets edit games Anzio cpoint add A
+Example: /assets edit games Indochina cpoint add A
 
 This will set capture point A at your current location.
 
@@ -257,9 +258,9 @@ The maps group will control all the custom shaders and fog. You will create this
 
 /assets create maps <mapName> <author>
 
-Example: /assets create maps mapAnzio sealalert
+Example: /assets create maps mapIndochina Gran_96
 
-This will create a map with the name mapAnzio and the map creator as sealalert. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
+This will create a map with the name mapIndochina and the map creator as Gran_96. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
 
 ### Environments
 
@@ -320,15 +321,23 @@ Using "/assets edit maps (map name) enviroment edit (enviroment name) weather ad
 
     They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
 
-### Adding mobs
+### Mobs
 
 Using "/assets edit maps (map name) environment edit (enviroment name) entitySpawn add (entity)" will spawn mobs upon starting a match wherever the creator stood when typing the command.
+
+### Music
+
+Using "/assets edit maps (map name) musicset europe" will add music to a map
+
+### Change author 
+
+Using "/assets edit maps author (author name)" will change the names set upon map creation.
 
 ### Teams
 
 /assets edit maps <mapName> teams set <Axis/Allies> <nation> <skin>
 
-You can customize the different nations in the game and the armor that they will be wearing.
+You can customize the different nations in the game and the armor that they will be wearing. Both the Axis and Allies can be part of the same nation. The uniforms continental for the us and regulars for gb will make players fight each other with nothing but brown bess muskets, just as the founding fathers intended. 
 
 Nations:
 
