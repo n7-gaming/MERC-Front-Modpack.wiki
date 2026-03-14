@@ -1,0 +1,1 @@
+the page for the Map creation turtorial
