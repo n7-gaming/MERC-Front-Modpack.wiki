@@ -27,7 +27,7 @@ Additional documentation can be found in the following sections:
 
 Resource Packs – Information about resource packs used by the project
 
-Datapacks – Datapacks included in the repository
+[Data packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Data-packs) – Datapacks included in the repository 
 
 Map Asset Tutorial – Guide for creating assets and maps
 
