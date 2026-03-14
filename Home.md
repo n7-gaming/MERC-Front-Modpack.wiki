@@ -25,6 +25,8 @@ Datapacks used by maps or gameplay systems
 
 Additional documentation can be found in the following sections:
 
+[Gameplay Features](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Gameplay-Features) - Documentation for Gameplay Features
+
 [Official Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Official-Servers) - Information about the official servers
 
 [Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
