@@ -29,12 +29,8 @@ Additional documentation can be found in the following sections:
 
 [Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
 
-[Resource Packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Resource-Packs) - Information about resource packs used by the project
-
-[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
-
-[Data packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Data-packs) - Datapacks included in the repository 
-
 [Map creation tutorial](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Map-creation-tutorial) - Guide for creating assets and maps
 
-[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
+[Resource Packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Resource-Packs) - Information about resource packs used by the project
+
+[Data packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Data-packs) - Datapacks included in the repository 
