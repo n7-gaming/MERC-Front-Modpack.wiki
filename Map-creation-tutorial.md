@@ -324,7 +324,7 @@ Using "/assets edit maps (map name) enviroment edit (enviroment name) (sky/cloud
 
 Using "/assets edit maps (map name) enviroment edit (enviroment name) weather add (weather name)" can be used to add custom weather effects.
 
-    They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
+They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
 
 ### Mobs
 
