@@ -21,8 +21,6 @@ Resource packs used by the modpack
 
 Datapacks used by maps or gameplay systems
 
-Map assets and related resources
-
 ### Documentation
 
 Additional documentation can be found in the following sections:
