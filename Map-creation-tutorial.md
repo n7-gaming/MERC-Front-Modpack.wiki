@@ -277,6 +277,9 @@ Remember that any changes made in one enviroment will not affect any other one, 
 ### Shaders & Fog
 
 /assets edit maps <mapName> environment edit <environmentName> shader set <shaderName>
+
+There are currently four shaders avalible: nezhit, italy, flashlight and battlefield. Due to spaghetti code, shader names must be typed in through "bf:shaders/post/(shader name).json".
+
 Available Shaders:
 bf:shaders/post/battlefield.json
 bf:shaders/post/flashlight.json
