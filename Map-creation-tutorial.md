@@ -320,6 +320,8 @@ Using "/assets edit maps (map name) enviroment edit (enviroment name) weather ad
 
     They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
 
+### Adding mobs
+
 Using "/assets edit maps (map name) environment edit (enviroment name) entitySpawn add (entity)" will spawn mobs upon starting a match wherever the creator stood when typing the command.
 
 ### Teams
