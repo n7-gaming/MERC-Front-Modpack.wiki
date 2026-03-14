@@ -116,7 +116,7 @@ This will clear whatever spawns you have created for the respective team
 
 /assets edit games <mapName> spawn add
 
-Example: /assets edit games Hangar spawn add
+Example: /assets edit games Heights spawn add
 
 This will create a random player spawn at your location
 
@@ -128,7 +128,7 @@ This will clear whatever random player spawns you have created
 
 /assets edit games <mapName> wp add
 
-Example: /assets edit games Hangar wp add
+Example: /assets edit games Heights wp add
 
 This will create a random weapon spawnpoint at your current location
 
