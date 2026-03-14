@@ -135,48 +135,6 @@ This will create a random weapon spawnpoint at your current location
 
 This will clear all the weapon spawn points that have been created
 
-## DEFUSAL (def)
-
-### Spawns
-
-/assets edit games <mapName> spawn add <Axis/Allies>
-
-Example: /assets edit games Brittany spawn add Allies
-
-This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
-
-/assets edit games <mapName> spawn clear <Axis/Allies>
-
-This will clear whatever spawns you have created for the respective team
-
-### Bomb Points
-
-/assets edit games <mapName> bp add <point>
-
-Example: /assets edit games Brittany bp add A
-
-This will create a bomb point A at your current location.
-
-/assets edit games <mapName> bp clear
-
-This will clear all created bomb points
-
-## SURVIVAL GAMES (sg)
-
-Any chests placed down on the server will automatically be used for looting purposes in game
-
-### Player Spawns
-
-/assets edit games <mapName> spawn add
-
-Example: /assets edit games Hacksaw spawn add
-
-This will create a random player spawn at your location
-
-/assets edit games <mapName> spawn clear
-
-This will clear whatever random player spawns you have created
-
 ## INFECTED (inf)
 
 ### Player Spawns
@@ -202,7 +160,7 @@ Zone creation and removal
 /assets edit games <mapName> zone add <zoneName>
 /assets edit games <mapName> zone remove <zoneName>
 
-Zombie spawns
+### Zombie spawns
 
 /assets edit games <mapName> zone edit spawn add/clear <zoneName>
 
@@ -210,7 +168,7 @@ This will add a zombie spawn for that zone. (or clear it) You must have at least
 
 /assets edit games <mapName> zones will list all the created zones and their triggering doors.
 
-Doors
+### Doors
 
 Creation
 
@@ -232,11 +190,9 @@ List all Doors and Zone triggers:
 
 /assets edit games <mapName> doors
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-CONQUEST (conq)
+## CONQUEST (conq)
 
-Create the lobby as usual with /assets edit games <mapName> lobby
-Capture Points
+### Capture Points
 
 /assets edit games <mapName> cpoint add <point>
 
@@ -247,7 +203,8 @@ This will set capture point A at your current location.
 /assets edit games <mapName cpoint clear
 
 This will clear all created capture points
-Ammo Points
+
+### Ammo Points
 
 /assets edit games <mapName> apoint add
 
@@ -258,7 +215,8 @@ This will create an ammo point at your current location
 /assets edit  games <mapName> apoint clear
 
 This will clear all created ammo points
-Spawns
+
+### Spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
@@ -269,7 +227,7 @@ This will set the Axis spawn at your current location. If you would like to set 
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This is the same as the spawn creation command except it clears spawns
-Boundary
+### Boundary
 
 The boundary is an invisible barrier that if you go past it will render an "Out of Bounds" screen. This is used for creating borders around your map where you would not like players to go.
 
@@ -282,7 +240,8 @@ This will create a Vertices at your location. Place down points points and the g
 /assets edit games <mapName> boundary reset
 
 This will clear all vertices and wall segments
-Vehicle Spawns
+
+### Vehicle Spawns
 
 This will add a location where a vehicle will spawn. (You can have one vehicle per vehicle point. A new vehicle will spawn every 30s if a vehicle from the same point does not exist)
 
@@ -292,8 +251,7 @@ Replace <tank> with any blockfront vehicle (including AA guns)
 
 /assets edit games Cliffside vpoint add allies bf:sherman_tank 
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-MAP CREATION
+# MAP CREATION
 
 The maps group will control all the custom shaders and fog. You will create this group AND the games group which is displayed above. Once both these groups are set up and configured you can merge the two to create your own playable match with custom fog.
 
@@ -306,11 +264,11 @@ Environments
 
 Environments allow you to have different setting presets for the map chosen at random. The "default" environment is created automatically, and cannot be removed.
 
-Create environment:
+### Create environment:
 
 /assets edit maps <mapName> environment add <environmentName>
 
-Shaders & Fog
+### Shaders & Fog
 
 /assets edit maps <mapName> environment edit <environmentName> shader set <shaderName>
 Available Shaders:
@@ -348,7 +306,8 @@ If you want to remove, do:
 Example: /assets edit maps Nezhit environment edit default fogDensity set 10 25
 
 This will start the fog 10 blocks around the player, then do a smooth transition on 15 more blocks to be completely opaque.
-Teams
+
+### Teams
 
 /assets edit maps <mapName> teams set <Axis/Allies> <nation> <skin>
 
@@ -391,14 +350,14 @@ You can set the time of your match using the command
 
 /assets edit maps <mapName> environment edit <environmentName> time set <timeValue>
 
-Time:
+### Time:
 
 Day - 1000
 Night - 13000
 Midnight - 18000
 Noon - 6000
 
-FINAL TOUCHES & COMBINING GROUPS
+# FINAL TOUCHES & COMBINING GROUPS
 
 Now that you have created a match with the games group type and a match with the maps group type, you can merge the two together so that your domination match can have the custom fog or water that you desire.
 
@@ -407,12 +366,13 @@ Now that you have created a match with the games group type and a match with the
 For the <mapName> variable you want to put the name of the match you created with the games group type. (At the very top of this post). For the <map> you want to put the name of the match that you just created with the maps group type.
 IMPORTANT
 
-ALWAYS MAKE SURE TO DO /assets save-all BEFORE YOU CLOSE OR RESTART THE SERVER.
+**⚠️ ALWAYS MAKE SURE TO DO /assets save-all BEFORE YOU CLOSE OR RESTART THE SERVER.**
 
 If you do not save, then all of the matches you have created will be deleted.
 
-Also always run /assets test once you are done. This will inform you of anything you are missing.
-Tanks & Entities
+**⚠️ Also always run /assets test once you are done. This will inform you of anything you are missing.**
+
+### Tanks & Entities
 
 (You must have Operator Status and be in a custom match while running the following commands for them to function as intended)
 
@@ -471,6 +431,4 @@ Map Rotation (On by default) If you would like to have multiple matches and have
 
 and it will add it to the rotation pool. Any map with rotation set to false will NOT appear in the voting pool You must do this to every map that you want in the pool
 
-ALL THE OF THE COMMANDS WILL ONLY WORK ON SERVERS NOT SINGLEPLAYER
-
-⚠️ MANY OF THESE COMMANDS ARE OUTDATED!
+⚠️ **ALL THE OF THE COMMANDS WILL ONLY WORK ON SERVERS NOT SINGLEPLAYER**
