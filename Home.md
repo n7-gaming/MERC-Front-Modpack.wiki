@@ -25,16 +25,16 @@ Datapacks used by maps or gameplay systems
 
 Additional documentation can be found in the following sections:
 
-[Official Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Official-Servers) Information about the official servers
+[Official Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Official-Servers) - Information about the official servers
 
-[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) – Information about server integration and setup
+[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
 
-[Resource Packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Resource-Packs) – Information about resource packs used by the project
+[Resource Packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Resource-Packs) - Information about resource packs used by the project
 
-[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) – Information about server integration and setup
+[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
 
-[Data packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Data-packs) – Datapacks included in the repository 
+[Data packs](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Data-packs) - Datapacks included in the repository 
 
-[Map creation tutorial](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Map-creation-tutorial) – Guide for creating assets and maps
+[Map creation tutorial](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Map-creation-tutorial) - Guide for creating assets and maps
 
-[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) – Information about server integration and setup
+[Custom Servers](https://github.com/n7-gaming/MERC-Front-Modpack/wiki/Custom-Servers) - Information about server integration and setup
