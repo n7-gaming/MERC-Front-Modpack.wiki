@@ -1,4 +1,4 @@
-GAME CREATION
+# GAME CREATION
 
 With the BlockFront asset system, custom matches are separated into two groups:
 
@@ -28,11 +28,9 @@ Next do /assets edit games <mapName> lobby
 Make sure to set the lobby before anything else! Without the lobby, the game will not properly run This will set the match lobby at your currently location
 Capture Points
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-DOMINATION (dom)
+## DOMINATION (dom)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run (/assets edit games <mapName> lobby) This will set the match lobby at your currently location
-Capture Points
+### Capture Points
 
 /assets edit games <mapName> cpoint add <point>
 
@@ -43,7 +41,8 @@ This will set capture point A at your current location.
   /assets edit games <mapName cpoint clear
 
 This will clear all created capture points
-Ammo Points
+
+### Ammo Points
 
 /assets edit games <mapName> apoint add
 
@@ -56,7 +55,7 @@ This will create an ammo point at your current location
 This will clear all created ammo points
 
 
-Spawns
+### Spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
@@ -68,11 +67,9 @@ This will set the Axis spawn at your current location. If you would like to set 
 
 This is the same as the spawn creation command except it clears spawns
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-TEAM DEATHMATCH (tdm)
+## TEAM DEATHMATCH (tdm)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. (/assets edit games <mapName> lobby) This will set the match lobby at your currently location.
-Spawns
+### Spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
@@ -84,11 +81,9 @@ This will add the Allies spawn at your current location. If you would like to pl
 
 This will clear whatever spawns you have created for the respective team
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-FREE FOR ALL (ffa)
+## FREE FOR ALL (ffa)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. (/assets edit games <mapName> lobby) This will set the match lobby at your currently location.
-Spawns
+### Spawns
 
 /assets edit games <mapName> spawn add
 
@@ -100,11 +95,9 @@ This will create a random player spawn at your location
 
 This will clear whatever random player spawns you have created
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-GUN GAME (gg)
+## GUN GAME (gg)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. (/assets edit games <mapName> lobby) This will set the match lobby at your currently location.
-Spawns
+### Spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
@@ -116,11 +109,9 @@ This will add the Allies spawn at your current location. If you would like to pl
 
 This will clear whatever spawns you have created for the respective team
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-TROUBLE TOWN (ttt)
+## TROUBLE TOWN (ttt)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. (/assets edit games <mapName> lobby) This will set the match lobby at your currently location.
-Player Spawns
+### Player Spawns
 
 /assets edit games <mapName> spawn add
 
@@ -131,7 +122,8 @@ This will create a random player spawn at your location
 /assets edit games <mapName> spawn clear
 
 This will clear whatever random player spawns you have created
-Weapon Spawns
+
+### Weapon Spawns
 
 /assets edit games <mapName> wp add
 
@@ -143,15 +135,9 @@ This will create a random weapon spawnpoint at your current location
 
 This will clear all the weapon spawn points that have been created
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-DEFUSAL (def)
+## DEFUSAL (def)
 
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run.
-
-(/assets edit games <mapName> lobby)
-This will set the match lobby at your currently location.
-
-Spawns
+### Spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
@@ -162,7 +148,8 @@ This will add the Allies spawn at your current location. If you would like to pl
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This will clear whatever spawns you have created for the respective team
-Bomb Points
+
+### Bomb Points
 
 /assets edit games <mapName> bp add <point>
 
@@ -174,33 +161,11 @@ This will create a bomb point A at your current location.
 
 This will clear all created bomb points
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-TRAILER (mov)
-
-This is a temporary gamemode used to film the official blockfront trailer.
-
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run.
-
-(/assets edit games <mapName> lobby)
-
-This will set the match lobby at your currently location.
-Spawns
-
-/assets edit games <mapName> spawn add <Axis/Allies>
-
-Example: /assets edit games Donner spawn add Allies
-
-This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
-
-/assets edit games <mapName> spawn clear <Axis/Allies>
-
-This will clear whatever spawns you have created for the respective team
-
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-SURVIVAL GAMES (sg)
+## SURVIVAL GAMES (sg)
 
 Any chests placed down on the server will automatically be used for looting purposes in game
-Player Spawns
+
+### Player Spawns
 
 /assets edit games <mapName> spawn add
 
@@ -212,23 +177,25 @@ This will create a random player spawn at your location
 
 This will clear whatever random player spawns you have created
 
-[Top ▲](https://blockfront.wiki.gg/wiki/Map_creation#top)
-INFECTED (inf)
+## INFECTED (inf)
 
-Create the lobby as usual with /assets edit games <mapName> lobby
-Player Spawns
+### Player Spawns
 
 /assets edit games <mapName> spawn add/clear
 
 This will set a player spawn at your location
-Vendor
+
+### Vendor
 
 /assets edit games <mapName> vendor add/clear
 
 This will set a vendor spawn at your location (At least 1 vendor spawn is required)
-Zones
 
-Zones are used to unlock different parts of the map. A zone must have a door but a door doesn't always have a zone. A zone will allow new zombies to spawn in that newly unlocked area and the more zones, the more zombies.
+### Zones
+
+Zones are used to unlock different parts of the map. A zone must have a door but a door doesn't always have a zone. A zone will allow new zombies to spawn in that newly unlocked area and the more zones, the more zombies. 
+
+**Important! ⚠️ The starting zone always has to be named "main" otherwise matchmaking will crash.**
 
 Zone creation and removal
 
