@@ -281,7 +281,7 @@ The maps group will control all the custom shaders and fog. You will create this
 
 Example: /assets create maps Indochina Gran_96
 
-This will create a map with the name Indochina and the map creator as Gran_96. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
+This will create a map with the name Indochina and the map creator as Gran_96. Map names will be displayed upon joining a match, or when pressing tab. Remember the map asset can be used multiple times since it only sets the shader and other colors and utillities. So if you have the same map twice with different gamemodes you can use the same map asset twice. Author names may include spaces (e.g: Zheng He).
 
 ### Environments
 
@@ -415,6 +415,8 @@ If you need to change the author use:
 
     /assets edit maps author (author name)
 
+Author names may include spaces (e.g: Zheng He).
+
 ### Teams
 
 To set the nations and they're uniforms use:
@@ -467,12 +469,17 @@ Noon - 6000
 
 # FINAL TOUCHES & COMBINING GROUPS
 
-Now that you have created a match with the games group type and a match with the maps group type, you can merge the two together so that your domination match can have the custom fog or water that you desire.
+Now that you have created a match with the games group type and a match with the maps group type, you can merge the two together so that your match can have the custom fog or water that you desire.
 
-/assets edit games <mapName> map <map>
+### Merging games and maps
 
-For the <mapName> variable you want to put the name of the match you created with the games group type. (At the very top of this post). For the <map> you want to put the name of the match that you just created with the maps group type.
-IMPORTANT
+To merge your game and map asset use:
+
+    /assets edit games <mapName> map <map>
+
+For the <mapName> variable you want to put the name of the match you created with the games group type. (At the very top of this post). For the <map> you want to put the name of the match that you just created with the maps group type. Remember the map asset can be used multiple times since it only sets the shader and other colors and utillities. So if you have the same map twice with different gamemodes you can use the same map asset.
+
+### IMPORTANT
 
 **⚠️ ALWAYS MAKE SURE TO DO /assets save-all BEFORE YOU CLOSE OR RESTART THE SERVER.**
 
@@ -486,56 +493,56 @@ If you do not save, then all of the matches you have created will be deleted.
 
 If you would like to spawn a tank or any other blockfront asset during your custom match do:
 
-/bf admin tank bf:sherman_tank
+    /bf admin tank bf:sherman_tank
 
 The bf:sherman_tank can be replaced with other vehicles including the Flak guns.
 
 If would you like to summon the obunga nextbot do:
 
-/bf admin nextbot
+    /bf admin nextbot
 
 Warning: The obunga will have no AI and won't be able to chase you
 
 Pausing & Changing map (You must have Operator Status and be in a custom match while running the following commands for them to function as intended)
 
-/bf admin pause
+    /bf admin pause
 
 This will pause the match timer until the command is run again
 
-/bf admin changemap <mapName>
+    /bf admin changemap <mapName>
 
 This will change the map you are currently playing on to whatever map you specify in the command (Make sure to use the mapName of the match under the games category)
 Joining
 
 Now that you've made your match and have both groups combined, its time to actually join your custom match!
 
-/bf join <mapName>
+    /bf join <mapName>
 
 This will put you into the custom match that you have just created
 
 If you would like to force others into your custom match you can do
 
-/execute as <player/@a> run bf join <mapName>
+    /execute as <player/@a> run bf join <mapName>
 
 If you would like to list out all the matches you have created you can do
 
-/assets list <maps/games>
+    /assets list <maps/games>
 
 By changing out the maps and games part of the command you can list the different types of matches you have made under those two groups.
 
 You can also teleport to your matches by doing
 
-/assets edit games <mapName> tp
+    /assets edit games <mapName> tp
 
 This will teleport you to wherever you have set the lobby for that match.
 
-/assets test
+    /assets test
 
 This will test to make sure all your matches are properly created and it will let you know about anything you've missed while creating your matches. If you receive any errors, please run this command and it will inform you of what you are missing.
 
 Map Rotation (On by default) If you would like to have multiple matches and have a voting screen like in game you can do
 
-/assets edit games <mapName> rotation <true/false>
+    /assets edit games <mapName> rotation <true/false>
 
 and it will add it to the rotation pool. Any map with rotation set to false will NOT appear in the voting pool You must do this to every map that you want in the pool
 
