@@ -501,8 +501,6 @@ If would you like to summon the obunga nextbot do:
 
     /bf admin nextbot
 
-Warning: The obunga will have no AI and won't be able to chase you
-
 Pausing & Changing map (You must have Operator Status and be in a custom match while running the following commands for them to function as intended)
 
     /bf admin pause
@@ -540,7 +538,9 @@ This will teleport you to wherever you have set the lobby for that match.
 
 This will test to make sure all your matches are properly created and it will let you know about anything you've missed while creating your matches. If you receive any errors, please run this command and it will inform you of what you are missing.
 
-Map Rotation (On by default) If you would like to have multiple matches and have a voting screen like in game you can do
+### Map Rotation
+
+If you would like to have multiple matches and have a voting screen like in game you can do
 
     /assets edit games <mapName> rotation <true/false>
 
