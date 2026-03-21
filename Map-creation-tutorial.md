@@ -28,7 +28,7 @@ Valid Game Types:
 
 ⚠️ Next do:
 
-/assets edit games <mapName> lobby
+    /assets edit games <mapName> lobby
 
 This sets the lobby at your current location.
 Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. This command will set the match lobby at your currently location
@@ -37,41 +37,41 @@ Make sure to set the lobby before anything else! Without the lobby, the game wil
 
 ### Capture Points
 
-/assets edit games <mapName> cpoint add <point>
+    /assets edit games <mapName> cpoint add <point>
 
  Example: /assets edit games Indochina cpoint add A
 
 This will set capture point A at your current location.
 
 
-/assets edit games <mapName cpoint clear
+    /assets edit games <mapName cpoint clear
 
 This will clear all created capture points
 
 ### Ammo Points
 
-/assets edit games <mapName> apoint add
+    /assets edit games <mapName> apoint add
 
 Example: /assets edit games Indochina apoint add
 
 This will create an ammo point at your current location
 
 
-/assets edit  games <mapName> apoint clear
+    /assets edit  games <mapName> apoint clear
 
 This will clear all created ammo points
 
 
 ### Spawns
 
-/assets edit games <mapName> spawn add <Axis/Allies>
+    /assets edit games <mapName> spawn add <Axis/Allies>
 
 Example: /assets edit games Indochina spawn add Axis
 
 This will set the Axis spawn at your current location. If you would like to set the allies spawn, replace Axis with Allies in the command above.
 
 
-/assets edit games <mapName> spawn clear <Axis/Allies>
+    /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This is the same as the spawn creation command except it clears spawns
 
@@ -79,14 +79,14 @@ This is the same as the spawn creation command except it clears spawns
 
 ### Spawns
 
-/assets edit games <mapName> spawn add <Axis/Allies>
+    /assets edit games <mapName> spawn add <Axis/Allies>
 
 Example: /assets edit games Indochina spawn add Allies
 
 This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
 
 
-/assets edit games <mapName> spawn clear <Axis/Allies>
+    /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This will clear whatever spawns you have created for the respective team
 
@@ -94,14 +94,14 @@ This will clear whatever spawns you have created for the respective team
 
 ### Spawns
 
-/assets edit games <mapName> spawn add
+    /assets edit games <mapName> spawn add
 
 Example: /assets edit games Indochina spawn add
 
 This will create a random player spawn at your location
 
 
-/assets edit games <mapName> spawn clear
+    /assets edit games <mapName> spawn clear
 
 This will clear whatever random player spawns you have created
 
@@ -109,14 +109,14 @@ This will clear whatever random player spawns you have created
 
 ### Spawns
 
-/assets edit games <mapName> spawn add <Axis/Allies>
+    /assets edit games <mapName> spawn add <Axis/Allies>
 
 Example: /assets edit games Indochina spawn add Allies
 
 This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
 
 
-/assets edit games <mapName> spawn clear <Axis/Allies>
+    /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This will clear whatever spawns you have created for the respective team
 
@@ -124,27 +124,27 @@ This will clear whatever spawns you have created for the respective team
 
 ### Player Spawns
 
-/assets edit games <mapName> spawn add
+    /assets edit games <mapName> spawn add
 
 Example: /assets edit games Indochina spawn add
 
 This will create a random player spawn at your location
 
 
-/assets edit games <mapName> spawn clear
+    /assets edit games <mapName> spawn clear
 
 This will clear whatever random player spawns you have created
 
 ### Weapon Spawns
 
-/assets edit games <mapName> wp add
+    /assets edit games <mapName> wp add
 
 Example: /assets edit games Indochina wp add
 
 This will create a random weapon spawnpoint at your current location
 
 
-/assets edit games <mapName> wp clear
+    /assets edit games <mapName> wp clear
 
 This will clear all the weapon spawn points that have been created
 
@@ -152,13 +152,13 @@ This will clear all the weapon spawn points that have been created
 
 ### Player Spawns
 
-/assets edit games <mapName> spawn add/clear
+    /assets edit games <mapName> spawn add/clear
 
 This will set a player spawn at your location
 
 ### Vendor
 
-/assets edit games <mapName> vendor add/clear
+    /assets edit games <mapName> vendor add/clear
 
 This will set a vendor spawn at your location (At least 1 vendor spawn is required)
 
@@ -166,18 +166,18 @@ This will set a vendor spawn at your location (At least 1 vendor spawn is requir
 
 Zones are used to unlock different parts of the map. A zone must have a door but a door doesn't always have a zone. A zone will allow new zombies to spawn in that newly unlocked area and the more zones, the more zombies. 
 
-/assets edit games <mapName> zones will list all the created zones and their triggering doors.
+    /assets edit games <mapName> zones will list all the created zones and their triggering doors.
 
 **Important! ⚠️ The starting zone always has to be named "main" otherwise matchmaking will crash.**
 
 ### Zone creation and removal
 
-/assets edit games <mapName> zone add <zoneName>
-/assets edit games <mapName> zone remove <zoneName>
+    /assets edit games <mapName> zone add <zoneName>
+    /assets edit games <mapName> zone remove <zoneName>
 
 ### Zombie spawns
 
-/assets edit games <mapName> zone edit spawn add/clear <zoneName>
+    /assets edit games <mapName> zone edit spawn add/clear <zoneName>
 
 This will add a zombie spawn for that zone. (or clear it) You must have at least one zombie spawn per zone.
 
@@ -185,27 +185,27 @@ This will add a zombie spawn for that zone. (or clear it) You must have at least
 
 Creation
 
-/assets edit games <mapName> door add <doorName> <cost>
+    /assets edit games <mapName> door add <doorName> <cost>
 
 
 Removal
 
-/assets edit games <mapName> door clear
+    /assets edit games <mapName> door clear
 
 
 Add/Remove a Zone trigger to a door
 
-/assets edit games <mapName> door zone add/remove <doorName> <zoneName>
+    /assets edit games <mapName> door zone add/remove <doorName> <zoneName>
 
 
 Remove ALL Zone triggers from a door:
 
-/assets edit games <mapName> door zone clear <doorName>
+    /assets edit games <mapName> door zone clear <doorName>
 
 
 List all Doors and Zone triggers:
 
-/assets edit games <mapName> doors
+    /assets edit games <mapName> doors
 
 ## CONQUEST (conq)
 
@@ -213,40 +213,40 @@ List all Doors and Zone triggers:
 
 ### Capture Points
 
-/assets edit games <mapName> cpoint add <point>
+    /assets edit games <mapName> cpoint add <point>
 
 Example: /assets edit games Indochina cpoint add A
 
 This will set capture point A at your current location.
 
 
-/assets edit games <mapName cpoint clear
+    /assets edit games <mapName cpoint clear
 
 This will clear all created capture points
 
 ### Ammo Points
 
-/assets edit games <mapName> apoint add
+    /assets edit games <mapName> apoint add
 
 Example: /assets edit games Indochina apoint add
 
 This will create an ammo point at your current location
 
 
-/assets edit  games <mapName> apoint clear
+    /assets edit  games <mapName> apoint clear
 
 This will clear all created ammo points
 
 ### Spawns
 
-/assets edit games <mapName> spawn add <Axis/Allies>
+    /assets edit games <mapName> spawn add <Axis/Allies>
 
 Example: /assets edit games Indochina spawn add Axis
 
 This will set the Axis spawn at your current location. If you would like to set the allies spawn, replace Axis with Allies in the command above.
 
 
-/assets edit games <mapName> spawn clear <Axis/Allies>
+    /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This is the same as the spawn creation command except it clears spawns
 ### Boundary
@@ -255,11 +255,11 @@ The boundary is an invisible barrier that if you go past it will render an "Out 
 
 Adding a vertices:
 
-/assets edit games <mapName> boundary add
+    /assets edit games <mapName> boundary add
 
 This will create a Vertices at your location. Place down points points and the game will automatically draw a straight line between them. Create points all around your map to make your border. Remember is it not perfect so for very round borders you may want to put a lot of points close together.
 
-/assets edit games <mapName> boundary reset
+    /assets edit games <mapName> boundary reset
 
 This will clear all vertices and wall segments
 
@@ -267,11 +267,11 @@ This will clear all vertices and wall segments
 
 This will add a location where a vehicle will spawn. (You can have one vehicle per vehicle point. A new vehicle will spawn every 30s if a vehicle from the same point does not exist)
 
-/assets edit games <mapName> vpoint add <Allies/Axis> <tank>
+    /assets edit games <mapName> vpoint add <Allies/Axis> <tank>
 
 Replace <tank> with any blockfront vehicle (including AA guns)
 
-/assets edit games Indochina vpoint add allies bf:sherman_tank 
+    /assets edit games Indochina vpoint add allies bf:sherman_tank 
 
 # MAP CREATION
 
