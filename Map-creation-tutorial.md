@@ -395,60 +395,70 @@ Multiple wheather effects may be used at once.
 
 ### Mobs
 
-Using "/assets edit maps (map name) environment edit (enviroment name) entitySpawn add (entity)" will spawn mobs upon starting a match wherever the creator stood when typing the command.
+To spawn mobs at the start of a match use:
+
+    /assets edit maps (map name) environment edit (enviroment name) entitySpawn add (entity)
+
+the mob will spawn where the player stood when using the command.
 
 ### Music
 
-Using "/assets edit maps (map name) musicset europe" will add music to a map
+To add music to your map use:
+
+    /assets edit maps (map name) musicset europe
+
+currently only music set europe is available.
 
 ### Change author 
 
-Using "/assets edit maps author (author name)" will change the names set upon map creation.
+If you need to change the author use:
+
+    /assets edit maps author (author name)
 
 ### Teams
 
-/assets edit maps <mapName> teams set <Axis/Allies> <nation> <skin>
+To set the nations and they're uniforms use:
+
+    /assets edit maps <mapName> teams set <Axis/Allies> <nation> <skin>
 
 You can customize the different nations in the game and the armor that they will be wearing. Both the Axis and Allies can be part of the same nation. The uniforms continental for the us and regulars for gb will make players fight each other with nothing but brown bess muskets, just as the founding fathers intended. 
 
-Nations:
+Available nations:
 
-us - US
-ger - Germany
-it - Italy
-pol - Poland
-fr - France
-ussr - Soviet
-gb - Britain
-jpn - Japan
+    us - US
+    ger - Germany
+    it - Italy
+    pol - Poland
+    fr - France
+    ussr - Soviet
+    gb - Britain
+    jpn - Japan
 
-Skins:
+Available uniforms:
 
-airborne - US
-marines - US
-infantry - US, POL, USSR, GB, JPN, FR, IT
-wehrmacht - GER
-afrikakorps - GER
-ss - GER
-snow - GER
-panzer - GER
-africa - GB
-parachute - GB
-continental - US
-regulars - GB
+    airborne - US
+    marines - US
+    infantry - US, POL, USSR, GB, JPN, FR, IT
+    wehrmacht - GER
+    afrikakorps - GER
+    ss - GER
+    snow - GER
+    panzer - GER
+    africa - GB
+    parachute - GB
+    continental - US
+    regulars - GB
 
-Example:
-
-/assets edit maps Zemsta teams set Allies pol infantry 
+Example: /assets edit maps Zemsta teams set Allies pol infantry 
 
 This will change the allies to be polish with the infantry armor
 Time
 
+### Time:
+
 You can set the time of your match using the command
 
-/assets edit maps <mapName> environment edit <environmentName> time set <timeValue>
-
-### Time:
+    /assets edit maps <mapName> environment edit <environmentName> time set <timeValue>
 
 Day - 1000
 Night - 13000
