@@ -9,7 +9,7 @@ The games group deals with the actual playable matches whereas the maps group de
 
 To start off do:
 
-`/assets create games <mapName> <game type>`
+    /assets create games <mapName> <game type>
 
 Example: /assets create games Indochina dom
 
