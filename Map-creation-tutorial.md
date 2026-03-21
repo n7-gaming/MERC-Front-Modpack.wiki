@@ -5,13 +5,15 @@ With the BlockFront asset system, custom matches are separated into two groups:
     games
     maps
 
-The games group deals with the actual playable matches whereas the maps group deals with custom shaders, map names, authors, and fog. If you want to create a full match you will have to create a match with both types and then merge them together.
+The games group deals with the actual playable matches whereas the maps group deals with custom shaders, map names, authors, and fog. If you want to create a full match you will have to create assets off both types and then merge them together.
+
+To start off do:
 
 /assets create games <mapName> <game type>
 
 Example: /assets create games Indochina dom
 
-This will create a match with the name Indochina and the gamemode as Domination.  It is recommended that you name games using the following convention: gamemode_map (e.g: tdm_Indochina).
+This will create a game asset with the name Indochina and the gamemode as Domination.  It is recommended that you name games using the following convention: gamemode_map (e.g: tdm_Indochina).
 
 Valid Game Types:
 
@@ -24,10 +26,12 @@ Valid Game Types:
     boot - Bootcamp
     conq - Conquest
 
-⚠️ Next do /assets edit games <mapName> lobby
+⚠️ Next do:
+
+/assets edit games <mapName> lobby
 
 This sets the lobby at your current location.
-Make sure to set the lobby before anything else! Without the lobby, the game will not properly run This will set the match lobby at your currently location
+Make sure to set the lobby before anything else! Without the lobby, the game will not properly run. This command will set the match lobby at your currently location
 
 ## DOMINATION (dom)
 
@@ -39,7 +43,8 @@ Make sure to set the lobby before anything else! Without the lobby, the game wil
 
 This will set capture point A at your current location.
 
-  /assets edit games <mapName cpoint clear
+
+/assets edit games <mapName cpoint clear
 
 This will clear all created capture points
 
@@ -50,6 +55,7 @@ This will clear all created capture points
 Example: /assets edit games Indochina apoint add
 
 This will create an ammo point at your current location
+
 
 /assets edit  games <mapName> apoint clear
 
@@ -64,6 +70,7 @@ Example: /assets edit games Indochina spawn add Axis
 
 This will set the Axis spawn at your current location. If you would like to set the allies spawn, replace Axis with Allies in the command above.
 
+
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
 This is the same as the spawn creation command except it clears spawns
@@ -74,9 +81,10 @@ This is the same as the spawn creation command except it clears spawns
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
-Example: /assets edit games Inferno spawn add Allies
+Example: /assets edit games Indochina spawn add Allies
 
 This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
+
 
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
@@ -88,9 +96,10 @@ This will clear whatever spawns you have created for the respective team
 
 /assets edit games <mapName> spawn add
 
-Example: /assets edit games Casino spawn add
+Example: /assets edit games Indochina spawn add
 
 This will create a random player spawn at your location
+
 
 /assets edit games <mapName> spawn clear
 
@@ -102,9 +111,10 @@ This will clear whatever random player spawns you have created
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
-Example: /assets edit games Asylum spawn add Allies
+Example: /assets edit games Indochina spawn add Allies
 
 This will add the Allies spawn at your current location. If you would like to place the Axis spawn, replace the Allies with Axis in the command above
+
 
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
@@ -116,9 +126,10 @@ This will clear whatever spawns you have created for the respective team
 
 /assets edit games <mapName> spawn add
 
-Example: /assets edit games Heights spawn add
+Example: /assets edit games Indochina spawn add
 
 This will create a random player spawn at your location
+
 
 /assets edit games <mapName> spawn clear
 
@@ -128,9 +139,10 @@ This will clear whatever random player spawns you have created
 
 /assets edit games <mapName> wp add
 
-Example: /assets edit games Heights wp add
+Example: /assets edit games Indochina wp add
 
 This will create a random weapon spawnpoint at your current location
+
 
 /assets edit games <mapName> wp clear
 
@@ -154,9 +166,11 @@ This will set a vendor spawn at your location (At least 1 vendor spawn is requir
 
 Zones are used to unlock different parts of the map. A zone must have a door but a door doesn't always have a zone. A zone will allow new zombies to spawn in that newly unlocked area and the more zones, the more zombies. 
 
+/assets edit games <mapName> zones will list all the created zones and their triggering doors.
+
 **Important! ⚠️ The starting zone always has to be named "main" otherwise matchmaking will crash.**
 
-Zone creation and removal
+### Zone creation and removal
 
 /assets edit games <mapName> zone add <zoneName>
 /assets edit games <mapName> zone remove <zoneName>
@@ -167,25 +181,27 @@ Zone creation and removal
 
 This will add a zombie spawn for that zone. (or clear it) You must have at least one zombie spawn per zone.
 
-/assets edit games <mapName> zones will list all the created zones and their triggering doors.
-
 ### Doors
 
 Creation
 
 /assets edit games <mapName> door add <doorName> <cost>
 
+
 Removal
 
 /assets edit games <mapName> door clear
+
 
 Add/Remove a Zone trigger to a door
 
 /assets edit games <mapName> door zone add/remove <doorName> <zoneName>
 
+
 Remove ALL Zone triggers from a door:
 
 /assets edit games <mapName> door zone clear <doorName>
+
 
 List all Doors and Zone triggers:
 
@@ -203,6 +219,7 @@ Example: /assets edit games Indochina cpoint add A
 
 This will set capture point A at your current location.
 
+
 /assets edit games <mapName cpoint clear
 
 This will clear all created capture points
@@ -211,9 +228,10 @@ This will clear all created capture points
 
 /assets edit games <mapName> apoint add
 
-Example: /assets edit games Kasserine apoint add
+Example: /assets edit games Indochina apoint add
 
 This will create an ammo point at your current location
+
 
 /assets edit  games <mapName> apoint clear
 
@@ -223,9 +241,10 @@ This will clear all created ammo points
 
 /assets edit games <mapName> spawn add <Axis/Allies>
 
-Example: /assets edit games Kasserine spawn add Axis
+Example: /assets edit games Indochina spawn add Axis
 
 This will set the Axis spawn at your current location. If you would like to set the allies spawn, replace Axis with Allies in the command above.
+
 
 /assets edit games <mapName> spawn clear <Axis/Allies>
 
@@ -252,7 +271,7 @@ This will add a location where a vehicle will spawn. (You can have one vehicle p
 
 Replace <tank> with any blockfront vehicle (including AA guns)
 
-/assets edit games Cliffside vpoint add allies bf:sherman_tank 
+/assets edit games Indochina vpoint add allies bf:sherman_tank 
 
 # MAP CREATION
 
