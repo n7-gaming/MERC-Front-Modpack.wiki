@@ -277,11 +277,11 @@ Replace <tank> with any blockfront vehicle (including AA guns)
 
 The maps group will control all the custom shaders and fog. You will create this group AND the games group which is displayed above. Once both these groups are set up and configured you can merge the two to create your own playable match with custom fog.
 
-/assets create maps <mapName> <author>
+    /assets create maps <mapName> <author>
 
-Example: /assets create maps mapIndochina Gran_96
+Example: /assets create maps Indochina Gran_96
 
-This will create a map with the name mapIndochina and the map creator as Gran_96. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
+This will create a map with the name Indochina and the map creator as Gran_96. Map names will be displayed upon joining a match, or when pressing tab. Remember that a single map asset can be used for multiple gamemodes. Author names may include spaces (e.g: Zheng He).
 
 ### Environments
 
@@ -289,61 +289,109 @@ Environments allow you to have different setting presets for the map chosen at r
 
 Create environment:
 
-In order to create a new enviroment use /assets edit maps <mapName> environment add <environmentName>
+In order to create a new enviroment use:
+
+    /assets edit maps <mapName> environment add <environmentName>
 
 Remember that any changes made in one enviroment will not affect any other one, so having a list of all changes made can come in handy in the future.
 
-### Shaders & Fog
+### Shaders
 
-/assets edit maps <mapName> environment edit <environmentName> shader set <shaderName>
+    /assets edit maps <mapName> environment edit <environmentName> shader set <shaderName>
 
-There are currently four shaders avalible: nezhit, italy, flashlight and battlefield. Due to spaghetti code, shader names must be typed in through "bf:shaders/post/(shader name).json".
+There are currently four shaders available:
 
-Available Shaders:
-bf:shaders/post/battlefield.json
-bf:shaders/post/flashlight.json
-bf:shaders/post/italy.json
-bf:shaders/post/nezhit.json
+    nezhit
+    italy
+    flashlight
+    battlefield
 
-Example: /assets edit maps Heights environment edit default shader set Nezhit
+Due to spaghetti code, shader names must be typed in through "bf:shaders/post/(shader name).json".
 
-This will set the map named "Heights" to the Nezhit shaders
+Shader names:
 
-To change the color of the fog, light, sky, or water, do:
+    bf:shaders/post/battlefield.json
+    bf:shaders/post/flashlight.json
+    bf:shaders/post/italy.json
+    bf:shaders/post/nezhit.json
 
-Fog: /assets edit maps <mapName> environment edit <environmentName> fogColor <hex code>
-Light: /assets edit maps <mapName> environment edit <environmentName> lightColor <hex code>
-Sky: /assets edit maps <mapName> environment edit <environmentName> skyColor <hex code>
-Water: /assets edit maps <mapName> environment edit <environmentName> waterColor <hex code>
+Example: /assets edit maps Indochina environment edit default shader set bf:shaders/post/nezhit.json
 
-Example: /assets edit maps Zemsta environment edit default fogColor #B5BBBA
-Example: /assets edit maps Zemsta environment edit default lightColor #B5BBBA
-Example: /assets edit maps Zemsta environment edit default skyColor #B5BBBA
-Example: /assets edit maps Zemsta environment edit default waterColor #B5BBBA
+This will set the map named "Indochina" to the Nezhit shaders
 
-This will set the color of water/sky/fog in your custom match to the hex code #B5BBBA (Light gray) If you want to have a custom color for water/sky/fog you can just look up a hex color picker and just paste whatever color code you want into the command.
+### Fog
+
+To change the color of the fog do:
+
+    Fog: /assets edit maps <mapName> environment edit <environmentName> fogColor <hex code>
+
+Example: /assets edit maps Indochina environment edit default fogColor #B5BBBA
+
 
 To change the fog Density, do:
 
-/assets edit maps <mapName> environment edit <environmentName> fogDensity set <nearValue> <farValue>
+    /assets edit maps <mapName> environment edit <environmentName> fogDensity set <nearValue> <farValue>
 
 If you want to remove, do:
 
-/assets edit maps <mapName> environment edit <environmentName> fogDensity clear
+    /assets edit maps <mapName> environment edit <environmentName> fogDensity clear
 
-Example: /assets edit maps Nezhit environment edit default fogDensity set 10 25
+Example: /assets edit maps Indochina environment edit default fogDensity set 10 25
 
 This will start the fog 10 blocks around the player, then do a smooth transition on 15 more blocks to be completely opaque.
 
+### Light
+
+To change the color of the light do:
+
+    Light: /assets edit maps <mapName> environment edit <environmentName> lightColor <hex code>
+
+Example: /assets edit maps Indochina environment edit default lightColor #B5BBBA
+
+### Sky
+
+To change the color of the sky do:
+
+    Sky: /assets edit maps <mapName> environment edit <environmentName> skyColor <hex code>
+
+Example: /assets edit maps Indochina environment edit default skyColor #B5BBBA
+
+### Water
+
+To change the color of the water do:
+
+    Water: /assets edit maps <mapName> environment edit <environmentName> waterColor <hex code>
+
+Example: /assets edit maps Indochina environment edit default waterColor #B5BBBA
+
+### Colors
+
+The commands for fog, light, sky and water above will set the color of water/sky/fog in your custom match to the hex code #B5BBBA (Light gray) If you want to have a custom color for water/sky/fog you can just look up a hex color picker and just paste whatever color code you want into the command.
+
 ### Skybox and Clouds
 
-Using "/assets edit maps (map name) enviroment edit (enviroment name) (sky/clouds) (enable/disable)" Will toggle the skybox or clouds.
+To toggle the skybox or clouds use:
+
+    /assets edit maps (map name) enviroment edit (enviroment name) (sky/clouds) (enable/disable)
 
 ### Weather effects
 
-Using "/assets edit maps (map name) enviroment edit (enviroment name) weather add (weather name)" can be used to add custom weather effects.
+To set the wheather effect off an environment use:
 
-They are the following: snow, light_snow, falling_leaves, falling_ash, city_war, spuken, infected_nezhit, rainstorm. Multiple may be used at once. 
+    /assets edit maps (map name) enviroment edit (enviroment name) weather add (weather name)
+
+The available wheather effects are as follows
+
+    snow
+    light_snow
+    falling_leaves
+    falling_ash
+    city_war
+    spuken
+    infected_nezhit
+    rainstorm
+
+Multiple wheather effects may be used at once. 
 
 ### Mobs
 
