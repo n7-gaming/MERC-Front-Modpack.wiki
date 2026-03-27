@@ -456,16 +456,16 @@ Example: /assets edit maps Zemsta teams set Allies pol infantry
 This will change the allies to be polish with the infantry armor
 Time
 
-### Time:
+### Time
 
 You can set the time of your match using the command
 
-    /assets edit maps <mapName> environment edit <environmentName> time set <timeValue>
+    /assets edit maps <mapName> environment edit <environmentName> time <timeValue>
 
-Day - 1000
-Night - 13000
-Midnight - 18000
-Noon - 6000
+    Day - 1000
+    Night - 13000
+    Midnight - 18000
+    Noon - 6000
 
 # FINAL TOUCHES & COMBINING GROUPS
 
