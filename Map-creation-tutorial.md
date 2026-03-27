@@ -462,6 +462,7 @@ You can set the time of your match using the command
 
     /assets edit maps <mapName> environment edit <environmentName> time <timeValue>
 
+Example times:
     Day - 1000
     Night - 13000
     Midnight - 18000
